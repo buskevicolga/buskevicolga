@@ -1,16 +1,16 @@
-## Hi there 👋
+#👋 Hi, I`m Olga! 
 
-<!--
-**buskevicolga/buskevicolga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔦 About Me
+Transforming my career through AI & code
+🎓 Currenly learning AI - First Development at Aria AI
+🌖 Building digital skills for remote opportunities
+## 🚀 Currently Learning 
+- AI - powered development with Claude
+- GitHub & version control
+- Building real - world projects
+## 📫 Les`s Connect
+- GitHub : [@buskevicolga ] (https://github.com/buskevicolga)
+ 
+---
+⚡ Fun fact: Every commit is a step towards transformation!
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
